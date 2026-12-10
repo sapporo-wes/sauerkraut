@@ -121,6 +121,11 @@ $ cd /path/to/working/directory/
 $ sauerkraut/scripts/download.sh sauerkraut/download_links/reference_hg38_somatic.download_links.txt reference_hg38/somatic
 ```
 
+`transcriptList.exact_uniprot_matches.AKT1_CRLF2_FGFR1.txt`, a transcript selection list for Funcotator, is not in the list above: it is distributed only in the bucket `gs://broad-public-datasets/funcotator/`, which is now a requester-pays bucket. If you need the file, download it with your own Google Cloud billing project and put it in the same directory:
+```
+$ gsutil -u <YOUR_BILLING_PROJECT> cp gs://broad-public-datasets/funcotator/transcriptList.exact_uniprot_matches.AKT1_CRLF2_FGFR1.txt reference_hg38/somatic/
+```
+
 Calculate bwa index files and create small test data by executing the following commands:
 ```
 $ cd /path/to/working/directory/
@@ -228,7 +233,6 @@ The following files will be downloaded or created:
 |  |--funcotator_dataSources.v1.6.20190124s.tar.gz
 |  |--small_exac_common_3.hg38.vcf.gz
 |  |--small_exac_common_3.hg38.vcf.gz.tbi
-|  |--transcriptList.exact_uniprot_matches.AKT1_CRLF2_FGFR1.txt
 |--sv
 |  |--GRCh38_Nmask.bed
 |  |--MANE.GRCh38.v0.95.select_ensembl_genomic.gtf
@@ -277,6 +281,11 @@ $ cd /path/to/working/directory/
 $ sauerkraut/scripts/download.sh sauerkraut/download_links/reference_hg19_somatic.download_links.txt reference_hg19/somatic
 ```
 
+`transcriptList.exact_uniprot_matches.AKT1_CRLF2_FGFR1.txt`, a transcript selection list for Funcotator, is not in the list above: it is distributed only in the bucket `gs://broad-public-datasets/funcotator/`, which is now a requester-pays bucket. If you need the file, download it with your own Google Cloud billing project and put it in the same directory:
+```
+$ gsutil -u <YOUR_BILLING_PROJECT> cp gs://broad-public-datasets/funcotator/transcriptList.exact_uniprot_matches.AKT1_CRLF2_FGFR1.txt reference_hg19/somatic/
+```
+
 Download RNA-seq related resource files from the URLs listed in **[reference_hg19_rna.download_links.txt](./download_links/reference_hg19_rna.download_links.txt)** by executing the following commnds:
 ```
 $ cd /path/to/working/directory/
@@ -301,7 +310,6 @@ The following files will be downloaded or created:
 |  |--common_snps.interval_list
 |  |--funcotator_dataSources.v1.6.20190124s.tar.gz
 |  |--ice_targets.tsv.interval_list
-|  |--transcriptList.exact_uniprot_matches.AKT1_CRLF2_FGFR1.txt
 |  |--wes-do-gc.pon.hdf5
 ```
 
